@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pixar-Style AI Spec Ads</title>
+<style>
+  :root{--bg:#0e1116;--card:#171b22;--ink:#eef1f5;--mute:#9aa4b2;--acc:#ffd23f}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+  main{max-width:900px;margin:0 auto;padding:40px 16px 60px}
+  h1{font-size:28px;margin:0 0 6px}
+  p.lead{color:var(--mute);margin:0 0 32px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px}
+  .card{background:var(--card);border-radius:14px;padding:14px}
+  video{width:100%;aspect-ratio:9/16;border-radius:10px;background:#000;display:block}
+  h2{font-size:18px;margin:12px 4px 4px}
+  .card p{color:var(--mute);margin:0 4px 4px;font-size:14px}
+  ul{color:var(--mute);font-size:15px;padding-left:20px}
+  footer{margin-top:32px;color:var(--mute);font-size:13px}
+  b{color:var(--acc);font-weight:600}
+</style>
+</head>
+<body>
+<main>
+  <h1>Pixar-style 3D AI story ads</h1>
+  <p class="lead">Two vertical 9:16 spec ads, about 1 minute each. Fictional brands, original scripts.</p>
+  <div class="grid">
+    <div class="card">
+      <video src="ad1_3pm_crash.mp4" poster="ad1.jpg" controls playsinline preload="metadata"></video>
+      <h2>The 3 PM Crash</h2>
+      <p>Tired office worker, a talking water drop reveals the hidden cause, fix, product shot. 62 s.</p>
+    </div>
+    <div class="card">
+      <video src="ad2_lunch_balloon.mp4" poster="ad2.jpg" controls playsinline preload="metadata"></video>
+      <h2>The Lunch Balloon</h2>
+      <p>Bloating after lunch, a talking stomach in a see-through body shot, fix, product shot. 61 s.</p>
+    </div>
+  </div>
+  <ul>
+    <li><b>Hook</b> in the first 3 seconds, problem → hidden cause → fix → product → payoff.</li>
+    <li>Same characters in every shot, one speaker per shot so lip-sync never lands on the wrong face.</li>
+    <li>Captions timed from the real audio, placed above the TikTok / Reels UI.</li>
+  </ul>
+  <footer>Spec ads made for portfolio. Brands shown are fictional.</footer>
+</main>
+</body>
+</html>
